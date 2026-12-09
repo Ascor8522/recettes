@@ -94,7 +94,7 @@ export class LidlRecipeProvider extends BaseProvider<LidlSearchCriteria, LidlSea
           amount: { minutes: recipe.preparationTime + recipe.cookingTime },
         },
         difficulty: difficulties[recipe.difficulty],
-        originalRecipeUrl: `https://recipes.lidl.be/recipes/${recipe.slug}`,
+        originalRecipeUrl: `https://recettes.lidl.be/recipes/${recipe.slug}`,
       };
     });
   }
